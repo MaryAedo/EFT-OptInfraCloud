@@ -1,0 +1,10 @@
+*.pem
+*.tfstate
+*.tfstate.*
+.terraform/
+.env
+test_evidencia_ep5.txt
+*.auto.tfvars
+terraform.tfvars
+lifecycle.json
+userdata.sh
