@@ -1,0 +1,8 @@
+aws_region      = "us-east-1"
+resource_suffix = "mam"
+management_cidr = "203.0.113.10/32" # Reemplazar por la IP/CIDR de administración real.
+s3_bucket_name  = "techmarket-catalog-assets-mam"
+ec2_public_key  = "ssh-rsa AAAA... reemplazar-por-clave-publica"
+
+# No guardar contraseñas en archivos. Proporcionar db_password con TF_VAR_db_password
+# desde un gestor de secretos o una variable protegida del entorno.
