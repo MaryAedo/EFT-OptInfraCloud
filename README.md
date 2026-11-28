@@ -68,6 +68,8 @@ El backend S3 requiere un bucket remoto creado previamente, cifrado, versionado 
 
 Los scripts `01` a `03` aplican subconjuntos de recursos Terraform y por ello comparten el mismo estado y variables. Para el despliegue completo, el método recomendado es un único `terraform apply` como arriba. Las operaciones `-target` se ofrecen para ejecución por fases y no deben sustituir el plan completo.
 
+La [bitácora técnica de comandos AWS CLI](scripts/README.md) documenta las etapas de red, seguridad, almacenamiento, cómputo, validación y limpieza con sus Indicadores de Logro.
+
 ```bash
 aws sts get-caller-identity
 ./scripts/01-network-security.sh
